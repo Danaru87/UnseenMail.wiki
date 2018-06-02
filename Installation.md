@@ -12,3 +12,16 @@
 1 - Clone this repo
 
 2 - install all dependencies 
+
+3 - Add following to your polybar configuration file
+
+
+	  [module/unread_mail]
+	  type = custom/script
+	  
+	  label-font = 2
+	  format-underline = #f50a4d
+	  click-left=  thunderbird & ; you can set your own client
+	  format = <label>
+	  exec = python path/to/python/script/UnseenMail.py
+	  interval = 100
