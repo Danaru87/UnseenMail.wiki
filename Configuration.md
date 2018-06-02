@@ -31,7 +31,7 @@ You need to retrieve a client secret from your [Google API Console](https://cons
 
 Please, refer to the official Google documentation to know how to get your OAuth 2.0 client IDs.
 
-Download your Gmail api .json file in your/UnseenMailPath/gmail/, rename it to client_secret.json
+Download your Gmail api .json file in your path/to/python/script/UnseenMail/gmail/, rename it to client_secret.json
 
 Insert this lines in your accounts.ini file:
 
