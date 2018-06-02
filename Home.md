@@ -7,4 +7,4 @@ Nowadays, it can scan your mailboxes using IMAP and Gmail APIs.
 
 - [Installation](Installation)
 
-- Configuration
+- [Configuration](Configuration)
