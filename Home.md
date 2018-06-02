@@ -1,5 +1,10 @@
 Welcome to the UnseenMail wiki!
 
-1 - Installation
+UnseenMail is a Polybar Python script for viewing unread email from multi accounts.
 
-2 - Configuration
+Nowadays, it can scan your mailboxes using IMAP and Gmail APIs.
+
+
+- Installation
+
+- Configuration
